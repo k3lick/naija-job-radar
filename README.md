@@ -21,22 +21,22 @@ HTML/CSS/JS, mobile-first, no build step. Ships with an **empty database**;
 run the fetcher once to fill it. (The sample listings under
 `tests/fixtures/` are hand-made test data, never presented as real jobs.)
 
-## Live demo
+## Live service
 
-**<https://naija-job-radar.100kelick.workers.dev>** — a hosted copy of
-this board running as a Cloudflare Worker, so anyone can browse listings
-in a browser without installing anything. It serves the same search UI
+**<https://naija-job-radar.100kelick.workers.dev>** — the live board,
+running as a Cloudflare Worker, so anyone can browse listings in a
+browser without installing anything. It serves the same search UI
 and API as the local version, stores listings in Cloudflare KV (one blob
 per source), and refreshes from the same two public feeds every 6 hours
 via a cron trigger — plus on demand via the "Refresh listings" button.
 The same honesty rules and coverage limits apply (see "Honest limits"
 below): only public feeds from HotNigerianJobs and MyJobMag, every
 listing keeps its source URL, salary/deadline shown only when the source
-states them, expired listings marked not deleted. Two hosted notes:
-listings can lag up to a minute behind a refresh (KV is eventually
-consistent), and AI CV-match is **not** configured on the hosted demo —
-it returns an honest error instead of a score. Run the local version
-below for CV-match and full control of your own database.
+states them, expired listings marked not deleted. Two notes about the
+live service: listings can lag up to a minute behind a refresh (KV is
+eventually consistent), and AI CV-match is **not** configured on the
+live service — it returns an honest error instead of a score. Run the
+local version below for CV-match and full control of your own database.
 
 ## Quick start
 
