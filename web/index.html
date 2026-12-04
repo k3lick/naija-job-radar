@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naija Job Radar — Nigerian tech jobs in one board</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Naija Job Radar</h1>
+  <p class="tagline">Public Nigerian job listings in one searchable board.
+  Every card links to the original posting. Salary and deadlines are shown
+  only when the source states them.</p>
+</header>
+
+<main>
+  <section class="search" aria-label="Search">
+    <input id="q" type="search" placeholder="Role keyword — e.g. developer, data, support"
+           aria-label="Role keyword">
+    <input id="loc" type="search" placeholder="Location — e.g. Lagos"
+           aria-label="Location">
+    <div class="chips" role="group" aria-label="Quick filters">
+      <button class="chip" id="chip-remote" aria-pressed="false">Remote</button>
+      <button class="chip" id="chip-lagos" aria-pressed="false">Lagos</button>
+      <button class="chip" id="chip-salary" aria-pressed="false">Salary shown</button>
+      <button class="chip" id="chip-today" aria-pressed="false">New today</button>
+      <button class="chip" id="chip-expired" aria-pressed="false">Show expired</button>
+    </div>
+    <div class="row">
+      <button id="btn-search" class="primary">Search</button>
+      <button id="btn-save">Save this search</button>
+      <button id="btn-refresh" title="Fetch the latest listings from all sources">↻ Refresh listings</button>
+    </div>
+    <div id="saved" class="saved" aria-label="Saved searches"></div>
+    <p id="status" class="status" role="status"></p>
+  </section>
+
+  <section id="results" aria-label="Results"></section>
+  <button id="btn-more" class="more" hidden>Load more</button>
+
+  <section class="cvmatch" aria-label="Optional CV match">
+    <h2>CV match <span class="badge">optional · AI</span></h2>
+    <p>Off by default. Works only if the server has an
+    <code>OPENAI_API_KEY</code> configured <em>and</em> you paste your CV
+    text below. If either is missing, you get an honest error — never a
+    made-up score.</p>
+    <textarea id="cv-text" rows="6" placeholder="Paste your CV text here…"></textarea>
+    <p class="hint">Pick “Score my CV” on any listing card.</p>
+    <p id="cv-status" class="status" role="status"></p>
+  </section>
+</main>
+
+<footer>
+  <p>Sources: public feeds from HotNigerianJobs and MyJobMag, fetched
+  politely (robots.txt respected, cached). Coverage is partial by design —
+  this board only mirrors public listings and always links back to the
+  original posting.</p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

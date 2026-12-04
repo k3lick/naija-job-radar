@@ -1,0 +1,10 @@
+.env
+jobs.db
+*.db-journal
+*.db-wal
+*.db-shm
+.naija-job-radar.pid
+.naija-job-radar.log
+.naija-job-radar.log.err
+__pycache__/
+*.pyc

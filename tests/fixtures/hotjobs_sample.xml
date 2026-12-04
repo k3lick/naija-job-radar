@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- TEST FIXTURE ONLY. Hand-made sample modelled on the real
+     HotNigerianJobs RSS structure. These are NOT real listings. -->
+<rss version='2.0' xmlns:atom='http://www.w3.org/2005/Atom'>
+  <channel>
+    <title>Hotnigerianjobs.com</title>
+    <link>https://www.hotnigerianjobs.com</link>
+    <description>Fixture feed for tests</description>
+    <item>
+      <title>Backend Developer at Example Fintech Ltd</title>
+      <link>https://www.hotnigerianjobs.com/hotjobs/999001/backend-developer-at-example-fintech.html</link>
+      <guid>https://www.hotnigerianjobs.com/hotjobs/999001/backend-developer-at-example-fintech.html</guid>
+      <category></category>
+      <description>Example Fintech Ltd is recruiting to fill the position of: Backend Developer. The position is located in Lagos State. Salary: N450,000 per month. Candidates should know Python and SQL.</description>
+      <pubDate>Fri, 04 Dec 2026 09:38:32 +0100</pubDate>
+    </item>
+    <item>
+      <title>Remote Customer Support Agent at Sample BPO</title>
+      <link>https://www.hotnigerianjobs.com/hotjobs/999002/remote-customer-support-agent-at-sample-bpo.html</link>
+      <guid>https://www.hotnigerianjobs.com/hotjobs/999002/remote-customer-support-agent-at-sample-bpo.html</guid>
+      <category></category>
+      <description>Sample BPO is recruiting to fill the position of: Remote Customer Support Agent. The position is located in Abuja. No salary is mentioned in this fixture description.</description>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Accountant at Fixture Foods</title>
+      <link>https://www.hotnigerianjobs.com/hotjobs/999003/accountant-at-fixture-foods.html</link>
+      <guid>https://www.hotnigerianjobs.com/hotjobs/999003/accountant-at-fixture-foods.html</guid>
+      <category></category>
+      <description>Fixture Foods needs an Accountant with two years of experience. This description states neither a location nor a salary.</description>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Broken Item With No Link</title>
+      <description>This fixture item has no link and must be skipped by the parser.</description>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
+    </item>
+  </channel>
+</rss>
